@@ -1,0 +1,527 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meldion Torres | Computer Engineering Student</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Nunito:ital,wght@0,300;0,400;0,600;1,300&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap 5 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <!-- AOS Animations -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+    <!-- External Stylesheet -->
+    <link rel="stylesheet" href="./index.css" />
+  </head>
+  <body>
+    <!-- ───────────────── NAVBAR ───────────────── -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+      <div class="container">
+        <a class="navbar-brand" href="#home">MT</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+        >
+          <i class="fas fa-bars"></i>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto gap-lg-2">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#tools">Tools</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ─────────────────  LANDING ───────────────── -->
+    <section class="me-section d-flex align-items-center" id="home">
+      <div class="container position-relative">
+        <div class="row align-items-center">
+          <div
+            class="col-lg-4 order-lg-1 order-2"
+            data-aos="fade-right"
+            data-aos-duration="900"
+          >
+            <h1 class="me-name text-center text-lg-start">Meldion Torres</h1>
+            <p class="me-tagline">
+              Computer Engineering Student &amp; Aspiring Full-Stack Developer
+              crafting purposeful digital experiences.
+            </p>
+            <div class="d-flex gap-3 flex-wrap mt-4">
+              <a href="#projects" class="btn btn-primary">View My Work</a>
+              <a href="#contact" class="btn btn-outline-light">Get In Touch</a>
+            </div>
+          </div>
+
+          <div
+            class="col-lg-8 order-lg-2 order-1 text-center mb-4 mb-lg-0"
+            data-aos="fade-left"
+            data-aos-duration="900"
+          >
+            <div class="me-photo-wrapper d-flex justify-content-center">
+              <img src="./pics/dp.png" alt="Meldion Torres" class="me-photo" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────── ABOUT ───────────────── -->
+    <section class="section-padded" id="about">
+      <div class="container">
+        <div class="section-header text-center mb-5" data-aos="fade-up">
+          <h2 class="section-title">About Me</h2>
+        </div>
+
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5" data-aos="fade-right" data-aos-duration="800">
+            <div class="about-img-wrapper">
+              <img
+                src="./pics/pic.png"
+                alt="Meldion Torres"
+                class="about-photo"
+              />
+            </div>
+          </div>
+
+          <div class="col-lg-7" data-aos="fade-left" data-aos-duration="800">
+            <h3 class="about-heading">A Builder at Heart</h3>
+            <p class="about-body">
+              I'm Meldion Torres, a Computer Engineering student at a university
+              in Pampanga, Philippines. My journey into tech started with
+              curiosity — tinkering with how things work — and grew into a
+              full-on passion for building software that matters.
+            </p>
+            <p class="about-body">
+              I thrive at the intersection of hardware understanding and
+              software craftsmanship. Whether it's designing intuitive
+              interfaces or architecting backend logic, I approach every project
+              with precision and creativity.
+            </p>
+            <p class="mt-3">
+              <strong>My Dream Career:</strong> To become a Full-Stack Software
+              Engineer at an innovative tech company — building scalable systems
+              and leading teams that create products improving everyday lives
+              across Southeast Asia and beyond.
+            </p>
+            <div class="d-flex gap-3 mt-4 flex-wrap">
+              <div class="info-chip">
+                <i class="fas fa-map-marker-alt"></i> Pampanga, Philippines
+              </div>
+              <div class="info-chip">
+                <i class="fas fa-graduation-cap"></i> Computer Engineering
+              </div>
+              <div class="info-chip">
+                <i class="fas fa-briefcase"></i> Available for Internships
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────── TOOLS ───────────────── -->
+    <section class="section-padded section-alt" id="tools">
+      <div class="container">
+        <div class="section-header text-center mb-5" data-aos="fade-up">
+          <h2 class="section-title">Tools &amp; Technologies</h2>
+          <p class="section-subtitle">
+            The technologies and frameworks I work with to bring ideas to life.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="0">
+            <div class="card text-center h-100 border">
+              <div class="card-body">
+                <div class="tool-icon-wrap">
+                  <i class="fas fa-code"></i>
+                </div>
+                <h5 class="card-title tool-title">Front-End</h5>
+                <p class="card-text tool-desc">
+                  HTML, CSS, JavaScript, Bootstrap, TKinter for desktop apps
+                </p>
+                <div class="tool-tags">
+                  <span class="tool-tag">HTML</span>
+                  <span class="tool-tag">CSS</span>
+                  <span class="tool-tag">JavaScript</span>
+                  <span class="tool-tag">Bootstrap</span>
+                  <span class="tool-tag">TKinter</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="col-md-6 col-lg-4"
+            data-aos="zoom-in"
+            data-aos-delay="100"
+          >
+            <div class="card text-center h-100 border">
+              <div class="card-body">
+                <div class="tool-icon-wrap">
+                  <i class="fas fa-server"></i>
+                </div>
+                <h5 class="card-title tool-title">Back-End</h5>
+                <p class="card-text tool-desc">
+                  Python, C++, Java for server-side logic and APIs
+                </p>
+                <div class="tool-tags">
+                  <span class="tool-tag">Python</span>
+                  <span class="tool-tag">Java</span>
+                  <span class="tool-tag">Firebase</span>
+                  <span class="tool-tag">C++</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="col-md-6 offset-md-3 col-lg-4 offset-lg-0"
+            data-aos="zoom-in"
+            data-aos-delay="200"
+          >
+            <div class="card text-center h-100 border">
+              <div class="card-body">
+                <div class="tool-icon-wrap">
+                  <i class="fas fa-paint-brush"></i>
+                </div>
+                <h5 class="card-title tool-title">UI/UX Design</h5>
+                <p class="card-text tool-desc">
+                  Wireframing and prototyping responsive interfaces
+                </p>
+                <div class="tool-tags">
+                  <span class="tool-tag">Balsamiq</span>
+                  <span class="tool-tag">Figma</span>
+                  <span class="tool-tag">Responsive</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────── PROJECTS ───────────────── -->
+    <section class="section-padded" id="projects">
+      <div class="container">
+        <div class="section-header text-center mb-5" data-aos="fade-up">
+          <h2 class="section-title">My Projects</h2>
+          <p class="section-subtitle">
+            A selection of personal and academic projects I've designed and
+            developed.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Card 1 -->
+          <div class="col-md-6 col-xl-3" data-aos="fade-up" data-aos-delay="0">
+            <div class="card h-100 border">
+              <div class="proj-img-wrap">
+                <img
+                  src="/pics/estimate.png"
+                  alt="Estimation App"
+                  class="proj-img"
+                />
+                <div class="proj-overlay">
+                  <a href="estimate.html" class="proj-overlay-btn"
+                    >View Details</a
+                  >
+                </div>
+              </div>
+              <div class="card-body proj-body">
+                <div class="proj-tags mb-2">
+                  <span class="proj-tag">Java</span>
+                  <span class="proj-tag">Firebase</span>
+                </div>
+                <h5 class="card-title proj-title">Estimation App</h5>
+                <p class="card-text proj-desc">
+                  An application that helps users estimate their needed savings
+                  over a defined time period with smart financial insights.
+                </p>
+                <a href="#" class="btn btn-outline-success"
+                  >View Project <i class="fas fa-arrow-right ms-1"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div
+            class="col-md-6 col-xl-3"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <div class="card h-100 border">
+              <div class="proj-img-wrap">
+                <img
+                  src="./pics/portfolio.png"
+                  alt="Developer Portfolio"
+                  class="proj-img"
+                />
+                <div class="proj-overlay">
+                  <a href="#" class="proj-overlay-btn">View Details</a>
+                </div>
+              </div>
+              <div class="card-body proj-body">
+                <div class="proj-tags mb-2">
+                  <span class="proj-tag">HTML</span>
+                  <span class="proj-tag">CSS</span>
+                  <span class="proj-tag">Bootstrap</span>
+                </div>
+                <h5 class="card-title proj-title">Developer Portfolio</h5>
+                <p class="card-text proj-desc">
+                  A responsive personal portfolio website built with Bootstrap
+                  5, showcasing projects, skills, and contact information.
+                </p>
+                <a href="#" class="btn btn-outline-success"
+                  >View Project <i class="fas fa-arrow-right ms-1"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div
+            class="col-md-6 col-xl-3"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <div class="card h-100 border">
+              <div class="proj-img-wrap">
+                <img
+                  src="./pics/merge.png"
+                  alt="Merge Sort Visualizer"
+                  class="proj-img"
+                />
+                <div class="proj-overlay">
+                  <a href="#" class="proj-overlay-btn">View Details</a>
+                </div>
+              </div>
+              <div class="card-body proj-body">
+                <div class="proj-tags mb-2">
+                  <span class="proj-tag">Tkinter</span>
+                  <span class="proj-tag">Python</span>
+                </div>
+                <h5 class="card-title proj-title">Merge Sort Visualizer</h5>
+                <p class="card-text proj-desc">
+                  A mobile productivity app that lets users create, organize,
+                  and track daily tasks with deadline reminders and priority
+                  flags.
+                </p>
+                <a href="#" class="btn btn-outline-success"
+                  >View Project <i class="fas fa-arrow-right ms-1"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div
+            class="col-md-6 col-xl-3"
+            data-aos="fade-up"
+            data-aos-delay="300"
+          >
+            <div class="card h-100 border">
+              <div class="proj-img-wrap">
+                <img
+                  src="./pics/period.png"
+                  alt="Periodic Table"
+                  class="proj-img"
+                />
+                <div class="proj-overlay">
+                  <a href="#" class="proj-overlay-btn">View Details</a>
+                </div>
+              </div>
+              <div class="card-body proj-body">
+                <div class="proj-tags mb-2">
+                  <span class="proj-tag">Python</span>
+                  <span class="proj-tag">HTML</span>
+                  <span class="proj-tag">CSS</span>
+                </div>
+                <h5 class="card-title proj-title">Periodic Table</h5>
+                <p class="card-text proj-desc">
+                  Periodic Table of Elements web app that provides detailed
+                  information about each element, including properties through
+                  interactive visualizations.
+                </p>
+                <a href="#" class="btn btn-outline-success"
+                  >View Project <i class="fas fa-arrow-right ms-1"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────── CONTACT ───────────────── -->
+    <section class="section-padded section-alt" id="contact">
+      <div class="container">
+        <div class="section-header text-center mb-5" data-aos="fade-up">
+          <h2 class="section-title">Contact Me</h2>
+          <p class="section-subtitle">
+            Have a project in mind or just want to connect? I'd love to hear
+            from you.
+          </p>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+            <div class="card text-center h-100 border">
+              <div class="card-body">
+                <div class="contact-icon-wrap">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <h6 class="contact-label">Email</h6>
+                <a href="mailto:tmeldion@gmail.com" class="contact-value"
+                  >tmeldion@gmail.com</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="card text-center h-100 border">
+              <div class="card-body">
+                <div class="contact-icon-wrap">
+                  <i class="fas fa-phone"></i>
+                </div>
+                <h6 class="contact-label">Phone</h6>
+                <a href="tel:+639196255745" class="contact-value"
+                  >(+63) 919 625 5745</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="card text-center h-100 border">
+              <div class="card-body">
+                <div class="contact-icon-wrap">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <h6 class="contact-label">Location</h6>
+                <span class="contact-value">Pampanga, Philippines</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Social Links -->
+        <div class="text-center mt-5" data-aos="fade-up" data-aos-delay="300">
+          <h5 class="social-heading mb-4">Find Me On</h5>
+          <div class="social-row d-flex justify-content-center gap-3 flex-wrap">
+            <a
+              href="https://github.com/Cudi07"
+              class="social-pill"
+              target="_blank"
+              rel="noopener"
+            >
+              <i class="fab fa-github"></i> GitHub
+            </a>
+            <a
+              href="https://www.facebook.com/Meldion.Elijah/"
+              class="social-pill"
+              target="_blank"
+              rel="noopener"
+            >
+              <i class="fab fa-facebook-f"></i> Facebook
+            </a>
+            <a
+              href="https://www.instagram.com/avidio__/"
+              class="social-pill"
+              target="_blank"
+              rel="noopener"
+            >
+              <i class="fab fa-instagram"></i> Instagram
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────── FOOTER ───────────────── -->
+    <footer class="site-footer">
+      <div class="container text-center">
+        <p class="footer-name">Meldion Torres</p>
+        <p class="footer-copy">
+          &copy; 2026 Meldion Torres. All Rights Reserved.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- AOS -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+      AOS.init({ once: true, offset: 60 });
+
+      // Navbar shrink on scroll
+      const nav = document.getElementById("mainNav");
+      window.addEventListener("scroll", () => {
+        nav.classList.toggle("scrolled", window.scrollY > 60);
+      });
+
+      // Smooth active link highlight
+      const sections = document.querySelectorAll("section[id]");
+      const links = document.querySelectorAll(".nav-link");
+      window.addEventListener("scroll", () => {
+        let current = "";
+        sections.forEach((s) => {
+          if (window.scrollY >= s.offsetTop - 200)
+            current = s.getAttribute("id");
+        });
+        links.forEach((l) => {
+          l.classList.toggle(
+            "active",
+            l.getAttribute("href") === "#" + current,
+          );
+        });
+      });
+
+      window.addEventListener("scroll", () => {
+        const scrollPosition = window.scrollY + window.innerHeight;
+        const pageHeight = document.documentElement.scrollHeight;
+        if (scrollPosition >= pageHeight - 100) {
+          links.forEach((l) => {
+            l.classList.toggle("active", l.getAttribute("href") === "#contact");
+          });
+        }
+      });
+    </script>
+  </body>
+</html>
